@@ -4,9 +4,9 @@ I put together a minimal Vonage Video (OpenTok) page: connect to a session, publ
 
 ## How to run it (step by step)
 
-1. **Add the credentials file**  
-   Before running, copy the `env-config.js` file I shared separately into the `js` folder (final path should be `js/env-config.js`).  
-   If you’re reviewing this repo: tokens expire, so ask me if the provided `env-config.js` is stale.
+1. **Paste credentials into `js/env-config.js`**  
+   This repo includes `js/env-config.js` but I’m committing it with **blank credentials**. Before running, open `js/env-config.js` and paste your **Application ID**, **Session ID**, and **JWT** into the three `window.VONAGE_*` strings.  
+   Tokens expire, so if you’re reviewing and the JWT is stale, let me know and I’ll share a fresh one.
 
 2. **Open the app**  
    Double‑click `index.html` and let it open in your browser.
@@ -18,8 +18,8 @@ I put together a minimal Vonage Video (OpenTok) page: connect to a session, publ
 
 - `index.html` — loads the Vonage SDK and my scripts  
 - `js/app.js` — connect / publish / subscribe  
-- `js/env-config.js` — **not committed**; real credentials go here  
+- `js/env-config.js` — credentials file (committed with blanks)
 
 ## Heads-up on secrets
 
-`env-config.js` is in `.gitignore` so keys don’t get committed. Nothing sensitive belongs in this README.
+I’m intentionally committing `js/env-config.js` with **blank values** so no secrets are in the repo. Nothing sensitive belongs in this README.
